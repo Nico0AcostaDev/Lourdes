@@ -1,0 +1,118 @@
+﻿{
+   "CodeGenerationMode": 4,
+   "ContextClassName": "LourdesContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "IrregularWords": null,
+   "MinimumProductVersion": "2.6.1465",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "Models",
+   "PluralRules": null,
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "Lourdes",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "SingularRules": null,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[dbo].[sp_alta_producto]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_consultar_stock_producto]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_devolver_item_deuda]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_editar_cliente]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_editar_producto]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_insertar_cliente]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_insertar_deuda_detalle]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_insertar_deuda]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_insertar_pago]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_insertar_producto_con_stock]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_obtener_clientes]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_obtener_detalle_deuda]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_obtener_deuda]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_obtener_productos_codigos]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_obtener_productos]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_obtener_stock_con_precio]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[sp_revertir_pago]",
+         "ObjectType": 1
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": false,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": false,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": true,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": false,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false,
+   "UseTypedTvpParameters": true
+}
